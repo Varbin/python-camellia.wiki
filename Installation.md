@@ -1,4 +1,4 @@
-# Simple way
+# Easy way
 
 Execute following commands:
 1. `[sudo] pip install python-camellia`
