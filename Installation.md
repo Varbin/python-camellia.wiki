@@ -12,8 +12,10 @@ Execute following commands:
 # Manual installation
 
 1. Download the latest source code
- a) With git: `git clone https//github.com/var-sec/python-camellia` `cd python-camellia`
- b) The source from the [cheeseshop](https://pypi.python.org/pypi/python-camellia/)
+
+  1. With git: `git clone https//github.com/var-sec/python-camellia` `cd python-camellia`
+  2. The source from the [cheeseshop](https://pypi.python.org/pypi/python-camellia/)
+
 2. `python setup.py build`
 3. `[sudo] python setup.py install`
 4. **Important**: Leave the build directory!
